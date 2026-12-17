@@ -1,0 +1,17 @@
+# Soft dependencies extracted from modules themselves.
+softdep phy_exynos_usbdrd_super post:dwc3-exynos-usb
+softdep exynos_pd_el3 pre: exynos-el2
+softdep sec_hard_reset_hook pre: pinctrl-samsung-core
+softdep mali_kbase pre: exynos-cpufreq
+softdep mali_kbase pre: memory_group_manager
+softdep mali_kbase pre: exynos-acme
+softdep dpu pre: cmupmucal clk_exynos exynos-pmu-if pinctrl-samsung-core fb phy-exynos-mipi exynos-pd exynos-pd-dbg samsung-iommu samsung_dma_heap
+softdep dpu pre: acpm-mfd-bus s2mpw03_mfd s2mpw03-regulator
+softdep softdog pre: s3c2410_wdt
+softdep mcd_panel pre: s2dos05-regulator i2c-exynos5
+softdep dwc3_exynos_usb pre:phy-exynos-usbdrd-super
+softdep exynos_devfreq pre: exynos_dm exynos_thermal  post: exynos-acme mali_kbase
+softdep exynos_cm pre: exynos-seh
+softdep sec_pm_debug pre: acpm-mfd-bus
+softdep exynos_pd pre: clk_exynos
+softdep samsung_iommu pre: samsung-iommu-group
